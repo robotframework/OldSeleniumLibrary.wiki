@@ -39,7 +39,7 @@ The demo is available on the
 
 After downloading and unzipping the package, you should have all the
 files in a directory `robotframework-seleniumlibrary-demo`. The
-`rundemo.py` script is used for [executing tests](#using-rundemo.py),
+`rundemo.py` script is used for [executing tests](#using-rundemopy),
 `demoapp` directory contains two versions of the [system under test](#systems-under-test),
 and actual [test cases](#test-cases) are in the `login_tests`
 directory.
@@ -50,7 +50,7 @@ To run the test cases execute the following command in the extracted directory:
     python rundemo.py login_tests
 ```
 
-This should work in most environments if you have Firefox installed. See chapter [executing tests](#using-rundemo.py) for more information about running the tests with different browsers.
+This should work in most environments if you have Firefox installed. See chapter [executing tests](#using-rundemopy) for more information about running the tests with different browsers.
 
 
 # Systems under test
@@ -125,7 +125,7 @@ generic keywords for web testing.
 
 The easiest way to run the test cases is using the already mentioned
 `rundemo.py` script, which automatically starts and stops both the
-[system under test](#system-under-test) and the
+[system under test](#systems-under-test) and the
 [Selenium Server](#selenium-server).
 Tests are executed by giving a path to tests to run as an argument to
 `rundemo.py`. It is possible to run either a single test case file by giving
@@ -186,7 +186,7 @@ down by overriding the `${DELAY}` variable:
 ## Running tests using `pybot`
 
 It is possible to run the tests also using the normal `pybot` start-up
-script, but that requires that the [demo application](#system-under-test)
+script, but that requires that the [demo application](#systems-under-test)
 and the [Selenium Server](#selenium-server) are started before. This might
 be a good idea if starting the demo application and Selenium Server takes
 a lot of time and you want to run tests multiple times.
