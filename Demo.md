@@ -20,16 +20,16 @@ The [SeleniumLibrary architecture](Architecture.md) gives an high level overview
 # Preconditions
 
 To be able to execute the demo, both
-[Robot Framework](http://code.google.com/p/robotframework/wiki/Installation)
+[Robot Framework](https://github.com/robotframework/robotframework/blob/master/INSTALL.rst)
 and
-[SeleniumLibrary](http://code.google.com/p/robotframework-seleniumlibrary/wiki/InstallationInstructions)
+[SeleniumLibrary](InstallationInstructions)
 need to be installed. Notice that in addition to [Python](http://python.org)
 required by Robot Framework, you need to have [Java](http://java.com) 1.5
-or newer to run [Selenium Server](#Selenium_Server.md).
+or newer to run [Selenium Server](#Selenium_Server).
 
 If you do not have time or interest to install everything, you can still
-take a look at the [test cases](#Test_cases.md) and generated
-[logs and reports](#Viewing_logs_and_reports.md) online.
+take a look at the [test cases](#Test_cases) and generated
+[logs and reports](#Viewing_logs_and_reports) online.
 
 
 # Downloading and executing the demo
@@ -39,8 +39,8 @@ The demo is available on the
 
 After downloading and unzipping the package, you should have all the
 files in a directory `robotframework-seleniumlibrary-demo`. The
-`rundemo.py` script is used for [executing tests](#Using_rundemo.py.md),
-`demoapp` directory contains two versions of the [system under test](#Systems_under_test.md),
+`rundemo.py` script is used for [executing tests](#Using_rundemo.py),
+`demoapp` directory contains two versions of the [system under test](#Systems_under_test),
 and actual [test cases](#Test_cases.md) are in the `login_tests`
 directory.
 
@@ -50,20 +50,20 @@ To run the test cases execute the following command in the extracted directory:
     python rundemo.py login_tests
 ```
 
-This should work in most environments if you have Firefox installed. See chapter [executing tests](#Using_rundemo.py.md) for more information about running the tests with different browsers.
+This should work in most environments if you have Firefox installed. See chapter [executing tests](#Using_rundemo.py) for more information about running the tests with different browsers.
 
 
 # Systems under test
 
 The system under test in the demo is a very simple application
 that only has login functionality. There are two versions of this application,
-one implemented as HTML pages and the other an Adobe Flex application. Both of these should run without special preconditions, but see [these instructions](FlexTesting.md) if you want to test your own Flex application.
+one implemented as HTML pages and the other an Adobe Flex application. Both of these should run without special preconditions, but see [these instructions](FlexTesting) if you want to test your own Flex application.
 
 The different versions of the application are shown in the below screenshots. The correct user name and password combination to both applications is `demo/mode` and using them will show you a welcome page. Otherwise an error page or dialog is shown.
 
-![http://wiki.robotframework-seleniumlibrary.googlecode.com/hg/demoapp_html.png](http://wiki.robotframework-seleniumlibrary.googlecode.com/hg/demoapp_html.png)
+![images/demoapp_html.png](images/demoapp_html.png)
 
-![http://wiki.robotframework-seleniumlibrary.googlecode.com/hg/demoapp_flex.png](http://wiki.robotframework-seleniumlibrary.googlecode.com/hg/demoapp_flex.png)
+![images/demoapp_flex.png](images/demoapp_flex.png)
 
 
 The demo applications are normally started and stopped automatically by
@@ -125,8 +125,8 @@ generic keywords for web testing.
 
 The easiest way to run the test cases is using the already mentioned
 `rundemo.py` script, which automatically starts and stops both the
-[system under test](#System_under_test.md) and the
-[Selenium Server](#Selenium_Server.md).
+[system under test](#System_under_test) and the
+[Selenium Server](#Selenium_Server).
 Tests are executed by giving a path to tests to run as an argument to
 `rundemo.py`. It is possible to run either a single test case file by giving
 a path to that file, or all test case files in a directory by
@@ -162,7 +162,7 @@ file, and it can be easily overridden from the command line:
 ```
 
 What browsers are supported and how to use them is explained in the
-[documentation](http://code.google.com/p/robotframework-seleniumlibrary/wiki/LibraryDocumentation)
+[documentation](LibraryDocumentation)
 of the `Open Browser` keyword.
 
 ## Selecting application to test
@@ -186,7 +186,7 @@ down by overriding the `${DELAY}` variable:
 ## Running tests using `pybot`
 
 It is possible to run the tests also using the normal `pybot` start-up
-script, but that requires that the [demo application](#System_under_test.md)
+script, but that requires that the [demo application](#System_under_test)
 and the [Selenium Server](#Selenium_Server.md) are started before. This might
 be a good idea if starting the demo application and Selenium Server takes
 a lot of time and you want to run tests multiple times.
@@ -223,13 +223,13 @@ Example outputs generated when these tests are run are available online:
 Robot Framework documentation is available on the project pages at
 http://robotframework.org. If you are new to the framework you may want to
 start from the
-[introduction slides](http://code.google.com/p/robotframework/wiki/IntroductionSlides) and then look at the
-[Quick Start Guide](http://code.google.com/p/robotframework/wiki/QuickStartGuide),
+[introduction slides](http://www.slideshare.net/pekkaklarck/robot-framework-introduction) and then look at the
+[Quick Start Guide](https://github.com/robotframework/QuickStartGuide/blob/master/QuickStart.rst),
 which also acts as another executable demo. All the Robot Framework features
 are documented in the comprehensive
-[User Guide](http://code.google.com/p/robotframework/wiki/UserGuide).
+[User Guide](http://robotframework.org/robotframework/).
 
 More information about the `SeleniumLibrary` is available here in the library's
 [wiki](http://code.google.com/p/robotframework-seleniumlibrary/w/list).
-Most importantly the [library documentation](LibraryDocumentation.md)
+Most importantly the [library documentation](LibraryDocumentation)
 documents all the available keywords.
