@@ -1,6 +1,6 @@
 
 
-![http://wiki.robotframework-seleniumlibrary.googlecode.com/hg/architecture.png](http://wiki.robotframework-seleniumlibrary.googlecode.com/hg/architecture.png)
+![images/architecture.png](images/architecture.png)
 
 # Test data
 
