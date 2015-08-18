@@ -25,11 +25,11 @@ and
 [SeleniumLibrary](InstallationInstructions)
 need to be installed. Notice that in addition to [Python](http://python.org)
 required by Robot Framework, you need to have [Java](http://java.com) 1.5
-or newer to run [Selenium Server](#Selenium_Server).
+or newer to run [Selenium Server](#selenium-server).
 
 If you do not have time or interest to install everything, you can still
-take a look at the [test cases](#Test_cases) and generated
-[logs and reports](#Viewing_logs_and_reports) online.
+take a look at the [test cases](#test-cases) and generated
+[logs and reports](#viewing-logs-and-reports) online.
 
 
 # Downloading and executing the demo
