@@ -2,7 +2,7 @@
 
 # SeleniumLibrary 2.6
 
-The absolutely biggest new feature in SeleniumLibrary 2.6 is the support for testing [Flex and Flash applications](FlexTesting.md) ([Issue&nbsp;31](https://github.com/robotframework/SeleniumLibrary/issues/31)). That alone would have been more than enough for a new major release, but there are also several important fixes and nice features for "normal" web testing.
+The absolutely biggest new feature in SeleniumLibrary 2.6 is the support for testing [Flex and Flash applications](FlexTesting) ([Issue&nbsp;31](https://github.com/robotframework/SeleniumLibrary/issues/31)). That alone would have been more than enough for a new major release, but there are also several important fixes and nice features for "normal" web testing.
 
 SeleniumLibrary 2.6 was released on Monday 2011-01-31. The installers are available on the [download page](http://code.google.com/p/robotframework-seleniumlibrary/downloads/list) and normal [installation instructions](InstallationInstructions.md) apply.
 
