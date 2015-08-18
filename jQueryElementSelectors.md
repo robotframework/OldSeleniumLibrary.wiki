@@ -41,5 +41,6 @@ New location strategy must be registered with `Add Location Strategy` keyword. I
 |:----------------------|:-------|:----------------------------------------------------------------------------------------|
 
 To use the new location prefix the jQuery locator with "jquery=" string:
+
 | Page Should Contain Element | jquery=div.#data-table > table |
 |:----------------------------|:-------------------------------|
