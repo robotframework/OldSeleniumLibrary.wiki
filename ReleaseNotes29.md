@@ -1,3 +1,16 @@
+# SeleniumLibrary 2.9.2
+
+SeleniumLibrary 2.9.2 is maintenance release mainly fixing incompatibility with Robot Framework 2.9. Also the bundled Selenium server has been upgraded which enhances compatibility with newer browsers.
+
+SeleniumLibrary 2.9.2 was released on September 2, 2015. It is very likely the last SeleniumLibrary release ever. All users are recommended to upgrade to [Selenium2Library](https://github.com/robotframework/Selenium2Library).
+
+| **ID** | **Type** | **Priority** | **Summary** |
+|:-------|:---------|:-------------|:------------|
+| #261 | bug | high | Library uses deprecated utility function in Robot Framework |
+| #273 | bug | high | Incompatibility with Robot Framework 2.9 |
+| #255 | bug | medium | Mistype in JVM option documentation for Start Selenium Server keyword |
+| #268 | bug | medium | Compatibility issue with latest Mozilla Firefox versions |
+
 # SeleniumLibrary 2.9.1
 
 This is maintenance release fixing a couple of small issues listed below.
