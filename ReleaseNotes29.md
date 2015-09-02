@@ -2,7 +2,9 @@
 
 SeleniumLibrary 2.9.2 is maintenance release mainly fixing incompatibility with Robot Framework 2.9. Also the bundled Selenium server has been upgraded which enhances compatibility with newer browsers.
 
-SeleniumLibrary 2.9.2 downloads are at [PyPI](https://pypi.python.org/pypi/robotframework-seleniumlibrary). Easiest way to install it is running `pip install --upgrade robotframework-seleniumlibrary`.
+SeleniumLibrary 2.9.2 downloads are at [PyPI](https://pypi.python.org/pypi/robotframework-seleniumlibrary). Easiest way to install it is using pip:
+
+    pip install --upgrade robotframework-seleniumlibrary
 
 SeleniumLibrary 2.9.2 was released on September 2, 2015. It is very likely the last SeleniumLibrary release ever. All users are recommended to upgrade to [Selenium2Library](https://github.com/robotframework/Selenium2Library).
 
