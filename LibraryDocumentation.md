@@ -1,7 +1,4 @@
-﻿#summary Keyword documentation for the SeleniumLibrary by release
-#labels Featured
-
-# Releases
+# Links to old keyword documentations at Google Code
   * [Version 2.9.1](http://robotframework-seleniumlibrary.googlecode.com/hg/doc/SeleniumLibrary.html?r=2.9.1)
   * [Version 2.9](http://robotframework-seleniumlibrary.googlecode.com/hg/doc/SeleniumLibrary.html?r=2.9)
   * [Version 2.8.1](http://robotframework-seleniumlibrary.googlecode.com/hg/doc/SeleniumLibrary.html?r=2.8.1)
@@ -18,7 +15,3 @@
   * [Version 2.1.1](http://robotframework-seleniumlibrary.googlecode.com/svn/tags/robotframework-seleniumlibrary-2.1.1/doc/SeleniumLibrary.html)
   * [Version 2.1](http://robotframework-seleniumlibrary.googlecode.com/svn/tags/robotframework-seleniumlibrary-2.1/doc/SeleniumLibrary.html)
   * [Version 2.0.2](http://robotframework-seleniumlibrary.googlecode.com/svn/tags/robotframework-seleniumlibrary-2.0.2/doc/SeleniumLibrary.html)
-
-# Under Development
-
-You can also take a sneak peek at the [version, that is currently under development](http://robotframework-seleniumlibrary.googlecode.com/hg/doc/SeleniumLibrary.html)
